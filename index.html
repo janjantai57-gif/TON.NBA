@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="mn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TONTON.NBA</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><div class="brand">TONTON<span>.NBA</span></div><div class="tag">NBA FANTASY LEAGUE</div></header>
+<main>
+<section class="hero"><div><p class="eyebrow">BUILD YOUR TEAM · COMPETE · WIN</p><h1>Өөрийн NBA<br><em>Fantasy багийг</em> бүрдүүл.</h1>
+<p class="muted">Бодит тоглолтын статистикт суурилсан fantasy платформ.</p></div><div class="budget"><small>TEAM SALARY CAP</small><strong>55,000₮</strong><span>7 тоглогч / 1 баг</span></div></section>
+<section class="stats"><div><small>ENTRY FEE</small><b>5,000₮</b></div><div><small>PLATFORM FEE</small><b>6%</b></div><div><small>ROSTER SIZE</small><b>7 PLAYERS</b></div></section>
+<section class="panel"><div class="section-head"><div><p class="eyebrow">01 / PLAYER POOL</p><h2>Тоглогч сонгох</h2></div><button id="refresh">Шинэчлэх ↻</button></div>
+<div class="notice" id="apiStatus">API төлөв шалгаж байна…</div><input id="search" placeholder="Тоглогчийн нэрээр хайх…" />
+<div id="players" class="players"><p class="muted">NBA тоглогчдын мэдээлэл татахын тулд API key тохируулна уу.</p></div></section>
+<section class="panel"><div class="section-head"><div><p class="eyebrow">02 / YOUR ROSTER</p><h2>Миний баг</h2></div><b id="salary">0₮ / 55,000₮</b></div>
+<div id="roster" class="roster"><p class="muted">Одоогоор тоглогч сонгоогүй байна.</p></div><div class="actions"><input id="owner" placeholder="Таны нэр"><input id="teamName" placeholder="Багийн нэр"><button id="save">Баг хадгалах</button></div><p id="saveMsg" class="muted"></p></section>
+<section class="panel"><div class="section-head"><div><p class="eyebrow">03 / LEADERBOARD</p><h2>Тэргүүлэгчдийн хүснэгт</h2></div><button id="loadBoard">Шинэчлэх</button></div><div id="board" class="muted">Бодит статистикийн холболт шаардлагатай.</div></section>
+<section class="panel scoring"><p class="eyebrow">FANTASY SCORING</p><h2>Онооны дүрэм</h2><div class="scoregrid"><span>PTS <b>+1</b></span><span>AST <b>+1.5</b></span><span>REB <b>+1.2</b></span><span>STL <b>+3</b></span><span>BLK <b>+3</b></span><span>TO <b>−1</b></span></div></section>
+<footer>TONTON.NBA · Бодит статистик баталгаажаагүй үед оноо зохиомлоор харуулахгүй.</footer>
+</main><script src="/app.js"></script></body></html>
